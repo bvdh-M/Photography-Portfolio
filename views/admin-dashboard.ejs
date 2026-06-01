@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard - Timeless Memories</title>
+  <link rel="stylesheet" href="/css/styles.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1515519128511-cbd81859fa91?q=80&w=3388&auto=format&fit=crop&ixlib=rb-4.0.3');" alt="Admin Dashboard Background Image">
+
+  <div class="bg-black bg-opacity-60 min-h-screen">
+
+    <!-- Admin Dashboard Header -->
+    <header class="text-white py-6 px-10 flex justify-between items-center">
+      <h1 class="text-4xl font-bold">Timeless Memories - Admin Dashboard</h1>
+      <div class="space-x-6">
+        <a href="/admin-settings" class="text-lg text-white hover:underline focus:outline-none">Settings</a>
+        <a href="/admin-logout" class="text-lg text-white hover:underline focus:outline-none">Logout</a>
+      </div>
+    </header>
+
+    <!-- Admin Dashboard Content -->
+    <section class="py-20 text-center text-white">
+      <h2 class="text-4xl font-bold mb-6">Welcome, <%= admin?.email || "Admin" %></h2>
+      <p class="text-lg mb-12">Manage your portfolio, view messages from clients, and update your settings below.</p>
+
+      <div class="max-w-4xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        <!-- Portfolio Management Link -->
+        <div class="bg-white text-black p-6 rounded-lg shadow-md hover:shadow-xl transition">
+          <h3 class="text-2xl font-semibold mb-4">Portfolio Management</h3>
+          <p class="text-lg mb-4">Add, update, or remove portfolio items to showcase your work.</p>
+          <a href="/add-portfolio" class="bg-yellow-500 text-black px-6 py-3 rounded-md font-semibold hover:bg-yellow-600 focus:outline-none transition">
+            <i class="fas fa-images"></i> Manage Portfolio
+          </a>
+        </div>
+
+        <!-- Messages Link -->
+        <div class="bg-white text-black p-6 rounded-lg shadow-md hover:shadow-xl transition">
+          <h3 class="text-2xl font-semibold mb-4">Messages</h3>
+          <p class="text-lg mb-4">View messages from potential clients and respond to inquiries.</p>
+          <a href="/view-messages" class="bg-yellow-500 text-black px-6 py-3 rounded-md font-semibold hover:bg-yellow-600 focus:outline-none transition">
+            <i class="fas fa-envelope"></i> View Messages
+          </a>
+        </div>
+
+        <!-- Settings Link -->
+        <div class="bg-white text-black p-6 rounded-lg shadow-md hover:shadow-xl transition">
+          <h3 class="text-2xl font-semibold mb-4">Settings</h3>
+          <p class="text-lg mb-4">Update your account details, including email and password.</p>
+          <a href="/admin-settings" class="bg-yellow-500 text-black px-6 py-3 rounded-md font-semibold hover:bg-yellow-600 focus:outline-none transition">
+            <i class="fas fa-cog"></i> Account Settings
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Footer -->
+  <footer class="text-white text-center py-6">
+    <p>&copy; 2024 Timeless Memories | All Rights Reserved</p>
+    <div class="space-x-4">
+      <a href="/privacy-policy" class="hover:underline focus:outline-none">Privacy Policy</a>
+      <a href="/terms-of-service" class="hover:underline focus:outline-none">Terms of Service</a>
+    </div>
+  </footer>
+
+  <!-- Include FontAwesome for Icons -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+</body>
+</html>

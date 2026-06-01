@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Settings - Timeless Memories</title>
+  <link rel="stylesheet" href="/css/styles.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1515519128511-cbd81859fa91?q=80&w=3388&auto=format&fit=crop&ixlib=rb-4.0.3');">
+
+  <div class="bg-black bg-opacity-60 min-h-screen flex items-center justify-center">
+
+    <!-- Admin Settings Form -->
+    <div class="bg-white text-black p-10 rounded-lg shadow-lg w-1/3">
+      <h2 class="text-4xl font-bold text-center mb-6">Admin Settings</h2>
+      
+      <!-- Update Form -->
+      <form action="/admin-settings" method="POST">
+        
+        <!-- Update Email -->
+        <div class="mb-6">
+          <label for="email" class="block text-lg font-semibold mb-2">New Email</label>
+          <input type="email" id="email" name="email" class="w-full p-4 bg-gray-100 text-lg rounded-md" required value="<%= admin.email %>" />
+        </div>
+
+        <!-- Update Password -->
+        <div class="mb-6">
+          <label for="password" class="block text-lg font-semibold mb-2">New Password</label>
+          <input type="password" id="password" name="password" class="w-full p-4 bg-gray-100 text-lg rounded-md" required />
+        </div>
+
+        <div class="mb-6">
+          <label for="confirmPassword" class="block text-lg font-semibold mb-2">Confirm Password</label>
+          <input type="password" id="confirmPassword" name="confirmPassword" class="w-full p-4 bg-gray-100 text-lg rounded-md" required />
+        </div>
+
+        <button type="submit" class="bg-yellow-500 text-black px-8 py-3 rounded-md font-semibold hover:bg-yellow-600 transition">Update Settings</button>
+      </form>
+
+      <!-- Error or Success Messages -->
+      <% if (error) { %>
+        <div class="mt-4 text-red-600 text-center">
+          <p><%= error %></p>
+        </div>
+      <% } %>
+
+      <% if (success) { %>
+        <div class="mt-4 text-green-600 text-center">
+          <p><%= success %></p>
+        </div>
+      <% } %>
+
+    </div>
+
+  </div>
+
+</body>
+</html>

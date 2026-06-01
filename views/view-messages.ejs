@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>View Messages - Timeless Memories Admin</title>
+  <link rel="stylesheet" href="/css/styles.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1515519128511-cbd81859fa91?q=80&w=3388&auto=format&fit=crop&ixlib=rb-4.0.3');">
+
+  <div class="bg-black bg-opacity-60 min-h-screen">
+
+    <!-- Header -->
+    <header class="text-white py-6 px-10 flex justify-between items-center">
+      <h1 class="text-4xl font-bold">Timeless Memories Admin</h1>
+      <div class="space-x-6">
+        <a href="/home" class="text-lg text-white hover:underline">Home</a>
+        <a href="/portfolio" class="text-lg text-white hover:underline">Portfolio</a>
+        <a href="/contact" class="text-lg text-white hover:underline">Contact</a>
+        <a href="/admin-settings" class="text-lg text-white hover:underline">Admin Settings</a>
+        <a href="/admin-logout" class="text-lg text-white hover:underline">Logout</a>
+      </div>
+    </header>
+
+    <!-- Messages Section -->
+    <section class="text-white py-20">
+      <h2 class="text-4xl font-bold text-center mb-6">Messages</h2>
+
+      <!-- Message Table -->
+      <div class="max-w-5xl mx-auto px-4">
+        <table class="w-full bg-white rounded-lg shadow-md">
+          <thead>
+            <tr class="bg-yellow-500 text-black">
+              <th class="py-3 px-6 text-left">Name</th>
+              <th class="py-3 px-6 text-left">Email</th>
+              <th class="py-3 px-6 text-left">Message</th>
+              <th class="py-3 px-6 text-left">Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- Loop through messages and display each one -->
+            <% messages.forEach(function(message) { %>
+            <tr class="border-t">
+              <td class="py-3 px-6"><%= message.name %></td>
+              <td class="py-3 px-6"><%= message.email %></td>
+              <td class="py-3 px-6"><%= message.message %></td>
+              <td class="py-3 px-6 space-x-2">
+                <form action="/mark-read/<%= message.id %>" method="POST" class="inline">
+                  <button class="bg-yellow-500 text-black px-4 py-2 rounded-md hover:bg-yellow-600">Mark as Read</button>
+                </form>
+                <form action="/delete-message/<%= message.id %>" method="POST" class="inline">
+                  <button class="bg-red-500 text-white px-4 py-2 rounded-md hover:bg-red-600">Delete</button>
+                </form>
+              </td>
+            </tr>
+            <% }); %>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Pagination or Load More (Optional) -->
+      <div class="text-center mt-6">
+        <button class="bg-yellow-500 text-black px-6 py-3 rounded-md font-semibold hover:bg-yellow-600 transition">Load More Messages</button>
+      </div>
+    </section>
+  </div>
+
+  <!-- Footer -->
+  <footer class="text-white text-center py-6">
+    <p>&copy; 2024 Timeless Memories | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>

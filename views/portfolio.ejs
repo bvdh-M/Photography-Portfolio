@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Timeless Memories</title>
+  <link rel="stylesheet" href="/css/styles.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1515519128511-cbd81859fa91?q=80&w=3388&auto=format&fit=crop&ixlib=rb-4.0.3');">
+
+  <div class="bg-black bg-opacity-60 min-h-screen">
+
+    <!-- Header -->
+    <header class="text-white py-6 px-10 flex justify-between items-center">
+      <h1 class="text-4xl font-bold">Timeless Memories</h1>
+      <div class="space-x-6">
+        <a href="/home" class="text-lg text-white hover:underline">Home</a>
+        <a href="/experience-page" class="text-lg text-white hover:underline">Experience</a>
+        <a href="/about" class="text-lg text-white hover:underline">About</a>
+        <a href="/contact" class="text-lg text-white hover:underline">Contact</a>
+        <a href="/admin-login" class="text-lg text-white hover:underline">Admin Login</a>
+      </div>
+    </header>
+
+    <!-- Portfolio Section -->
+    <section class="py-20 text-center text-white">
+      <h2 class="text-4xl font-bold mb-6">Our Portfolio</h2>
+      <p class="text-lg mb-12">Explore our curated collection of stunning photographs, capturing timeless moments.</p>
+
+      <!-- Filters Section -->
+      <div class="mb-12">
+        <button class="bg-yellow-500 text-black px-6 py-3 rounded-md hover:bg-yellow-600 transition mb-4">All</button>
+        <button class="bg-yellow-500 text-black px-6 py-3 rounded-md hover:bg-yellow-600 transition mb-4">Portrait</button>
+        <button class="bg-yellow-500 text-black px-6 py-3 rounded-md hover:bg-yellow-600 transition mb-4">Wedding</button>
+        <button class="bg-yellow-500 text-black px-6 py-3 rounded-md hover:bg-yellow-600 transition mb-4">Event</button>
+      </div>
+
+      <!-- Portfolio Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+        <!-- Portfolio Item 1 -->
+        <div class="relative overflow-hidden rounded-lg">
+          <img src="https://via.placeholder.com/300x200" alt="Portfolio Item 1" class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center text-white text-xl">Wedding</div>
+        </div>
+        <!-- Portfolio Item 2 -->
+        <div class="relative overflow-hidden rounded-lg">
+          <img src="https://via.placeholder.com/300x200" alt="Portfolio Item 2" class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center text-white text-xl">Portrait</div>
+        </div>
+        <!-- Portfolio Item 3 -->
+        <div class="relative overflow-hidden rounded-lg">
+          <img src="https://via.placeholder.com/300x200" alt="Portfolio Item 3" class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center text-white text-xl">Event</div>
+        </div>
+        <!-- Portfolio Item 4 -->
+        <div class="relative overflow-hidden rounded-lg">
+          <img src="https://via.placeholder.com/300x200" alt="Portfolio Item 4" class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center text-white text-xl">Landscape</div>
+        </div>
+        <!-- Repeat these portfolio items with your actual data -->
+      </div>
+
+      <!-- Pagination Section -->
+      <div class="text-center mt-6">
+        <button class="bg-yellow-500 text-black px-6 py-3 rounded-md font-semibold hover:bg-yellow-600 transition">Load More</button>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Footer -->
+  <footer class="text-white text-center py-6">
+    <p>&copy; 2024 Timeless Memories | All Rights Reserved</p>
+    <div class="space-x-4">
+      <a href="https://facebook.com" class="hover:underline">Facebook</a>
+      <a href="https://instagram.com" class="hover:underline">Instagram</a>
+      <a href="https://twitter.com" class="hover:underline">Twitter</a>
+    </div>
+  </footer>
+
+</body>
+</html>

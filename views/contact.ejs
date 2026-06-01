@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Timeless Memories</title>
+  <link rel="stylesheet" href="/css/styles.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1515519128511-cbd81859fa91?q=80&w=3388&auto=format&fit=crop&ixlib=rb-4.0.3');">
+
+  <div class="bg-black bg-opacity-60 min-h-screen">
+
+    <!-- Header -->
+    <header class="text-white py-6 px-10 flex justify-between items-center">
+      <h1 class="text-4xl font-bold">Timeless Memories</h1>
+      <div class="space-x-6">
+        <a href="/home" class="text-lg text-white hover:underline">Home</a>
+        <a href="/portfolio" class="text-lg text-white hover:underline">Portfolio</a>
+        <a href="/about" class="text-lg text-white hover:underline">About</a>
+        <a href="/admin-login" class="text-lg text-white hover:underline">Admin Login</a>
+      </div>
+    </header>
+
+    <!-- Contact Section -->
+    <section class="py-20 text-center text-white">
+      <h2 class="text-4xl font-bold mb-6">Contact Us</h2>
+
+      <!-- Contact Form -->
+      <div class="max-w-3xl mx-auto mb-12 px-4">
+        <h3 class="text-3xl font-semibold mb-4">Get in Touch</h3>
+        <p class="text-lg mb-6">We’d love to hear from you! Whether you're interested in booking a session, have a question, or just want to chat, feel free to reach out using the form below.</p>
+
+        <!-- Form to collect contact details -->
+        <form action="/contact" method="POST" class="space-y-6">
+          <div class="flex space-x-4">
+            <div class="w-full">
+              <label for="name" class="block text-lg">Your Name</label>
+              <input type="text" id="name" name="name" class="w-full p-4 bg-white text-black rounded-lg shadow-md focus:outline-none focus:ring-2 focus:ring-yellow-500" placeholder="Enter your name" required>
+            </div>
+            <div class="w-full">
+              <label for="email" class="block text-lg">Your Email</label>
+              <input type="email" id="email" name="email" class="w-full p-4 bg-white text-black rounded-lg shadow-md focus:outline-none focus:ring-2 focus:ring-yellow-500" placeholder="Enter your email" required>
+            </div>
+          </div>
+          <div>
+            <label for="message" class="block text-lg">Your Message</label>
+            <textarea id="message" name="message" rows="5" class="w-full p-4 bg-white text-black rounded-lg shadow-md focus:outline-none focus:ring-2 focus:ring-yellow-500" placeholder="Write your message here..." required></textarea>
+          </div>
+          <button type="submit" class="bg-yellow-500 text-black px-6 py-3 rounded-md font-semibold hover:bg-yellow-600 transition">Send Message</button>
+        </form>
+      </div>
+
+      <!-- Contact Details -->
+      <div class="max-w-3xl mx-auto mb-12 text-left px-4">
+        <h3 class="text-3xl font-semibold mb-4">Contact Information</h3>
+        <p class="text-lg mb-4"><strong>Email:</strong> <a href="mailto:info@timelessmemories.com" class="text-yellow-500 hover:underline">info@timelessmemories.com</a></p>
+        <p class="text-lg mb-4"><strong>Phone:</strong> <a href="tel:+1234567890" class="text-yellow-500 hover:underline">+1 (234) 567-890</a></p>
+        <p class="text-lg"><strong>Location:</strong> 123 Photography Lane, City, State, 12345</p>
+      </div>
+
+      <!-- Optional Map Section -->
+      <div class="max-w-3xl mx-auto mb-12">
+        <h3 class="text-3xl font-semibold mb-4">Find Us</h3>
+        <div class="aspect-w-16 aspect-h-9">
+          <!-- Embed Google Map (Optional) -->
+          <iframe class="w-full h-full rounded-lg shadow-md"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d120950.38384857553!2d-74.006015!3d40.712776!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25a29cba76e7b%3A0x31f4ab5ec7bb9d12!2sNew%20York%2C%20NY%2C%20USA!5e0!3m2!1sen!2sin!4v1651777019114!5m2!1sen!2sin"
+            allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <a href="/" class="bg-yellow-500 text-black px-6 py-3 rounded-md font-semibold hover:bg-yellow-600 transition">Back to Home</a>
+    </section>
+
+  </div>
+
+  <!-- Footer -->
+  <footer class="text-white text-center py-6">
+    <p>&copy; 2024 Timeless Memories | All Rights Reserved</p>
+    <div class="space-x-4">
+      <a href="https://facebook.com" class="hover:underline">Facebook</a>
+      <a href="https://instagram.com" class="hover:underline">Instagram</a>
+      <a href="https://twitter.com" class="hover:underline">Twitter</a>
+    </div>
+  </footer>
+
+</body>
+</html>

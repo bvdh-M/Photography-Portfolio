@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home - Timeless Memories</title>
+  <link rel="stylesheet" href="/css/styles.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1515519128511-cbd81859fa91?q=80&w=3388&auto=format&fit=crop&ixlib=rb-4.0.3');">
+
+  <div class="bg-black bg-opacity-60 min-h-screen">
+
+    <!-- Header -->
+    <header class="text-white py-6 px-10 flex justify-between items-center">
+      <h1 class="text-4xl font-bold">Timeless Memories</h1>
+      <div class="space-x-6">
+        <a href="/home" class="text-lg text-white hover:underline">Home</a>
+        <a href="/portfolio" class="text-lg text-white hover:underline">Portfolio</a>
+        <a href="/contact" class="text-lg text-white hover:underline">Contact</a>
+        <a href="/admin-login" class="btn">Admin Login</a>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="text-center text-white py-32">
+      <h2 class="text-5xl font-bold mb-6">Capture the Moments That Matter</h2>
+      <p class="text-xl mb-6">We are a team of professional photographers dedicated to preserving your special moments in time.</p>
+      <a href="/portfolio" class="bg-yellow-500 text-black px-8 py-3 rounded-md font-semibold hover:bg-yellow-600 transition">Explore Our Work</a>
+    </section>
+
+    <!-- Featured Work Section -->
+    <section class="py-20 text-center text-white bg-gray-800">
+      <h2 class="text-4xl font-bold mb-6">Featured Work</h2>
+      <p class="text-lg mb-12">Take a look at some of our most recent and breathtaking photos.</p>
+      
+      <!-- Featured Images Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-10 px-4">
+        <% featuredWork.forEach(function(work) { %>
+          <div class="relative group">
+            <img src="<%= work.imageUrl %>" alt="<%= work.title %>" class="w-full h-64 object-cover rounded-lg shadow-lg">
+            <div class="absolute inset-0 flex items-center justify-center bg-black bg-opacity-50 opacity-0 group-hover:opacity-100 transition duration-300">
+              <span class="text-white text-lg font-semibold"><%= work.title %></span>
+            </div>
+          </div>
+        <% }); %>
+      </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="py-20 text-center text-white">
+      <h3 class="text-3xl font-semibold mb-6">Get In Touch With Us</h3>
+      <p class="text-lg mb-6">We’d love to discuss your photography needs and help you create timeless memories.</p>
+      <a href="/contact" class="bg-yellow-500 text-black px-8 py-3 rounded-md font-semibold hover:bg-yellow-600 transition">Contact Us</a>
+    </section>
+
+  </div>
+
+  <!-- Footer -->
+  <footer class="text-white text-center py-6 bg-gray-800">
+    <p>&copy; 2024 Timeless Memories | All Rights Reserved</p>
+    <div class="space-x-4">
+      <a href="https://facebook.com" class="hover:underline">Facebook</a>
+      <a href="https://instagram.com" class="hover:underline">Instagram</a>
+      <a href="https://twitter.com" class="hover:underline">Twitter</a>
+    </div>
+  </footer>
+
+</body>
+</html>

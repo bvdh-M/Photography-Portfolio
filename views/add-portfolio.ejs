@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add Portfolio - Timeless Memories</title>
+  <link rel="stylesheet" href="/css/styles.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1515519128511-cbd81859fa91?q=80&w=3388&auto=format&fit=crop&ixlib=rb-4.0.3');">
+
+  <div class="bg-black bg-opacity-60 min-h-screen">
+
+    <!-- Header -->
+    <header class="text-white py-6 px-10 flex justify-between items-center">
+      <h1 class="text-4xl font-bold">Timeless Memories</h1>
+      <div class="space-x-6">
+        <a href="/home" class="text-lg text-white hover:underline">Home</a>
+        <a href="/portfolio" class="text-lg text-white hover:underline">Portfolio</a>
+        <a href="/experience-page" class="text-lg text-white hover:underline">Experience</a>
+        <a href="/contact" class="text-lg text-white hover:underline">Contact</a>
+        <a href="/admin-login" class="btn">Admin Login</a>
+      </div>
+    </header>
+
+    <!-- Add Portfolio Form Section -->
+    <section class="text-white py-20 px-10">
+      <h2 class="text-4xl font-bold text-center mb-6">Add New Portfolio Item</h2>
+
+      <form action="/add-portfolio" method="POST" class="max-w-3xl mx-auto bg-white text-black rounded-lg p-6 shadow-lg">
+        <div class="mb-6">
+          <label for="title" class="block text-lg font-semibold mb-2">Portfolio Title</label>
+          <input type="text" id="title" name="title" class="w-full p-4 bg-gray-100 text-lg rounded-md" required />
+        </div>
+
+        <div class="mb-6">
+          <label for="description" class="block text-lg font-semibold mb-2">Description</label>
+          <textarea id="description" name="description" rows="5" class="w-full p-4 bg-gray-100 text-lg rounded-md" required></textarea>
+        </div>
+
+        <div class="mb-6">
+          <label for="imageUrl" class="block text-lg font-semibold mb-2">Portfolio Image URL</label>
+          <input type="url" id="imageUrl" name="imageUrl" class="w-full p-4 bg-gray-100 text-lg rounded-md" placeholder="https://example.com/photo.jpg" required />
+        </div>
+
+        <button type="submit" class="bg-yellow-500 text-black px-8 py-3 rounded-md font-semibold hover:bg-yellow-600 transition">Add Portfolio Item</button>
+      </form>
+    </section>
+
+  </div>
+
+  <!-- Footer -->
+  <footer class="text-white text-center py-6 bg-gray-800">
+    <p>&copy; 2024 Timeless Memories | All Rights Reserved</p>
+    <div class="space-x-4">
+      <a href="https://facebook.com" class="hover:underline">Facebook</a>
+      <a href="https://instagram.com" class="hover:underline">Instagram</a>
+      <a href="https://twitter.com" class="hover:underline">Twitter</a>
+    </div>
+  </footer>
+
+</body>
+</html>
+
